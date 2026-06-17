@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "794503567836",
+    "project_id": "school-app-project-1b758",
+    "storage_bucket": "school-app-project-1b758.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:794503567836:android:5f10e3607b7f0428195719",
+        "android_client_info": {
+          "package_name": "app.school.chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQtnheXf2nzmzHRe8KBeiVOcrXo_H33fM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

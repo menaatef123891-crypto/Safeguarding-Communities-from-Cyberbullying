@@ -1,0 +1,42 @@
+name: flutter_application_1
+description: A new Flutter project
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ================= Firebase =================
+  firebase_core: ^4.10.0
+  firebase_auth: ^6.5.2
+  cloud_firestore: ^6.5.0
+  firebase_messaging: ^16.3.0
+
+  # ================= State Management =================
+  flutter_bloc: ^9.1.1
+  get_it: ^9.2.1
+
+  # ================= Networking =================
+  http: ^1.6.0
+
+  # ================= Local Storage =================
+  shared_preferences: ^2.2.3
+  intl: ^0.20.2
+  typed_data: ^1.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
