@@ -1,0 +1,19 @@
+Project Setup Instructions
+
+Please follow the steps below to run the project:
+
+1. Backend Server
+cd backend 
+pip install -r requirements.txt
+ uvicorn main:app --host 0.0.0.0 --port 8000 
+
+2. AI Service
+cd AI Models 
+pip install -r requirements.txt
+ uvicorn api_vs:app --host 0.0.0.0 --port 8001 
+
+3. Flutter Application
+flutter pub get
+ flutter run 
+
+Please make sure that both the Backend Server and AI Service are running before launching the Flutter application.
