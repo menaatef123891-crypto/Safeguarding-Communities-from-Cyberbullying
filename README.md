@@ -169,6 +169,30 @@ Make sure the Backend and AI Service are running before starting the Flutter app
 
 ---
 
+## 🔑 Test Accounts
+
+**Account 1**
+
+Email: sandy@gmail.com  
+Password: sandy12345  
+
+**Account 2**
+
+Email: roma@gmail.com  
+Password: roma12345  
+
+**Account 3**
+
+Email: josten@gmail.com  
+Password: josten12345  
+
+**Account 4**
+
+Email: kermena@gmail.com  
+Password: kermena12345  
+
+---
+
 ## 👨‍🏫 Supervision
 
 **Supervisor:** Dr. Yasmine Mahmoud
