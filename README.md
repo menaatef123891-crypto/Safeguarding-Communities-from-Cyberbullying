@@ -93,6 +93,7 @@ erDiagram
 
 - **Frontend:** Flutter (Dart)
 - **Backend:** FastAPI (Python)
+- **AI Service:** FastAPI (Python)
 - **Database:** Firebase Firestore
 - **Authentication:** Firebase Authentication
 - **AI & NLP:** TF-IDF, AraBERT, SVM, CNN, BiLSTM
@@ -134,14 +135,43 @@ erDiagram
 
 ```bash
 cd backend
+
 pip install -r requirements.txt
-fastapi dev main.py
+
+uvicorn main:app --host 0.0.0.0 --port 8000
 ```
+
+Backend API:
+
+```
+http://localhost:8000
+```
+
+---
+
+### AI Service Setup
+
+```bash
+cd AI
+
+pip install -r requirements.txt
+
+uvicorn api_vs:app --host 0.0.0.0 --port 8001
+```
+
+AI Service:
+
+```
+http://localhost:8001
+```
+
+---
 
 ### Frontend Setup
 
 ```bash
 flutter pub get
+
 flutter run
 ```
 
