@@ -129,9 +129,9 @@ erDiagram
 
 ---
 
-## 🛠️ Setup
+## 🛠️ Setup Instructions
 
-### Backend Setup
+### Backend
 
 ```bash
 cd backend
@@ -141,39 +141,31 @@ pip install -r requirements.txt
 uvicorn main:app --host 0.0.0.0 --port 8000
 ```
 
-Backend API:
-
-```
-http://localhost:8000
-```
-
 ---
 
-### AI Service Setup
+### AI Service
 
 ```bash
-cd AI
+cd AI Models
 
 pip install -r requirements.txt
 
 uvicorn api_vs:app --host 0.0.0.0 --port 8001
 ```
 
-AI Service:
-
-```
-http://localhost:8001
-```
-
 ---
 
-### Frontend Setup
+### Flutter App
 
 ```bash
 flutter pub get
 
 flutter run
 ```
+
+---
+
+Make sure the Backend and AI Service are running before starting the Flutter application.
 
 ---
 
