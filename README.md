@@ -1,13 +1,38 @@
-# flutter_application_1
+# Arabic Cyberbullying Detection System
 
-A new Flutter project.
+An AI-powered graduation project developed at the Egyptian E-Learning University (EELU) to detect, prevent, and manage cyberbullying in Arabic school chat applications in real time. The system analyzes messages before delivery using Natural Language Processing (NLP) and Machine Learning techniques, automatically blocks harmful content, generates warnings, and notifies school administrators, creating a safer and more respectful digital learning environment.
 
-## 📊 Database Schema
+---
+
+## 🎯 Project Objectives
+
+- Detect cyberbullying in Arabic messages with high accuracy.
+- Prevent harmful content from reaching students.
+- Enable administrators to monitor and respond to incidents promptly.
+- Promote a safe and respectful online communication environment.
+- Support schools with intelligent moderation tools.
+
+---
+
+## 📊 Model Performance
+
+| Component | Details |
+|-----------|---------|
+| Feature Extraction | TF-IDF + AraBERT |
+| Classification Models | SVM + CNN + BiLSTM |
+| Language | Arabic |
+| Final Accuracy | 91.89% |
+
+---
+
+## 📊 Data Model
 
 ```mermaid
 erDiagram
+
     User ||--o{ Message : sends
     User ||--o{ Warning : receives
+
     User {
         string user_id PK
         string name
@@ -18,6 +43,7 @@ erDiagram
     }
 
     ChatRoom ||--o{ Message : contains
+
     ChatRoom {
         string chat_id PK
         string name
@@ -26,6 +52,7 @@ erDiagram
 
     Message ||--|| Report : generates
     Message ||--o{ Warning : triggers
+
     Message {
         string message_id PK
         string content
@@ -60,38 +87,51 @@ erDiagram
     }
 ```
 
+---
+
 ## 🏗️ Architecture
 
-- **Frontend**: Flutter mobile app
-- **Backend**: FastAPI with Firebase Authentication
-- **Database**: Firebase Firestore
-- **AI**: Toxicity detection using NLP models
+- **Frontend:** Flutter (Dart)
+- **Backend:** FastAPI (Python)
+- **Database:** Firebase Firestore
+- **Authentication:** Firebase Authentication
+- **AI & NLP:** TF-IDF, AraBERT, SVM, CNN, BiLSTM
+
+---
 
 ## 🚀 Features
 
-- Real-time chat between students
-- Admin control over users and chat rooms
-- AI-based cyberbullying detection
-- Automatic warning system
-- User blocking and moderation
-- Tracking harmful behavior
+- Real-time Arabic cyberbullying detection.
+- Automatic blocking of harmful messages before delivery.
+- Toxicity score calculation and message classification.
+- Instant notifications for school administrators.
+- Automatic warning generation for offenders.
+- User moderation and account blocking.
+- Admin dashboard for monitoring incidents and reports.
+- Secure chat platform for students.
+- Cross-platform mobile application developed with Flutter.
+- Tracking harmful behavior and warning history.
 
-## 📁 Project Structure
+---
 
-```
-flutter_application_1/
-├── lib/                    # Flutter frontend
-├── backend/               # FastAPI backend
-│   ├── services/         # Business logic
-│   ├── docs/            # Backend documentation
-│   └── main.py          # API endpoints
-├── docs/                # Project documentation
-└── android/ios/         # Mobile platforms
-```
+## 🔄 System Workflow
+
+1. Student sends a message.
+2. Message is analyzed by the AI detection service.
+3. NLP preprocessing and feature extraction are applied.
+4. The hybrid model predicts whether the message contains cyberbullying.
+5. Safe messages are delivered normally.
+6. Harmful messages are blocked automatically.
+7. A warning is issued to the sender.
+8. The incident is stored in Firebase Firestore.
+9. Administrators receive an instant notification.
+
+---
 
 ## 🛠️ Setup
 
 ### Backend Setup
+
 ```bash
 cd backend
 pip install -r requirements.txt
@@ -99,13 +139,28 @@ fastapi dev main.py
 ```
 
 ### Frontend Setup
+
 ```bash
 flutter pub get
 flutter run
 ```
 
-## 📚 Documentation
+---
 
-- [Database Schema](docs/database-schema.md)
-- [Firebase Setup](backend/docs/FIREBASE_AUTH_SETUP.md)
-- [API Documentation](http://192.168.1.16:8000/docs) (when running)
+## 👨‍🏫 Supervision
+
+**Supervisor:** Dr. Yasmine Mahmoud
+
+**Teaching Assistant:** Eng. Engy Emad
+
+---
+
+## 👩‍💻 Team
+
+Graduation Project Team
+
+**Egyptian E-Learning University (EELU)**
+
+Faculty of Computers and Information Technology
+
+Class of 2026
